@@ -1,0 +1,1 @@
+import{j as o,n as m}from"./index-vMCTSLEr.js";import{P as r}from"./ProgramTemplate-CDxjsXP5.js";import"./CTA-FFhukTk9.js";import"./Marquee-CDRKXv2h.js";import"./Reveal-C3PVLGhq.js";import"./Section-rj6cptJG.js";import"./star-CoEfaTXS.js";const x=()=>o.jsx(r,{program:m});export{x as component};
